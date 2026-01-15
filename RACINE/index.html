@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Cinéma africain – Data visualisation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">CINÉMA AFRICAIN</div>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#">Données</a>
+    <a href="#">Visualisations</a>
+    <a href="#">Sources</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Le cinéma africain en données</h1>
+    <p>
+      Une exploration interactive de l’évolution, des pays et des genres
+      du cinéma africain à travers des visualisations de données.
+    </p>
+    <button>Explorer</button>
+  </div>
+</section>
+
+<!-- SECTION 3 BLOCS -->
+<section class="three-blocks">
+  <h2>Le cinéma africain en chiffres</h2>
+
+  <div class="blocks">
+
+    <div class="block">
+      <h3>Évolution dans le temps</h3>
+      <p>
+        Analyse de la production cinématographique africaine
+        depuis les années 1960.
+      </p>
+      <div class="flourish-embed flourish-chart" data-src="visualisation/27007399">
+        <script src="https://public.flourish.studio/resources/embed.js"></script>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Répartition par pays</h3>
+      <p>
+        Carte interactive des principaux pôles de production
+        cinématographique en Afrique. 
+      </p>
+      <div class="flourish-embed flourish-map" data-src="visualisation/27007568">
+        <script src="https://public.flourish.studio/resources/embed.js"></script>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Genres cinématographiques</h3>
+      <p>
+        Visualisation des genres dominants du cinéma africain.
+      </p>
+      <div class="flourish-embed flourish-chart" data-src="visualisation/27007726">
+        <script src="https://public.flourish.studio/resources/embed.js"></script>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SECTION LARGE -->
+<!-- EXPLORER LES DONNÉES -->
+<section class="wide-section">
+  <div class="wide-content">
+    
+    <div class="wide-text">
+      <h2>Explorer les données</h2>
+      <p>
+        Cette visualisation animée permet d’explorer l’évolution de la production
+        du cinéma africain au fil du temps, en mettant en évidence les dynamiques
+        entre genres cinéma africain et périodes. Elle offre une lecture comparative et chronologique
+        des données.
+      </p>
+
+      <a class="download" href="data/cinema_africain.xlsx" download>
+        Télécharger les données (Excel)
+      </a>
+    </div>
+
+    <div class="wide-image">
+      <div class="flourish-embed flourish-bar-chart-race"
+           data-src="visualisation/27029844">
+        <script src="https://public.flourish.studio/resources/embed.js"></script>
+        <noscript>
+          <img src="https://public.flourish.studio/visualisation/27029844/thumbnail"
+               width="100%" alt="bar-chart-race visualization" />
+        </noscript>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ACCÈS AUX DONNÉES -->
+<section class="data-section access-data">
+  <h2>Accès aux données</h2>
+  <p>
+    Les données utilisées pour ces visualisations sont issues de sources ouvertes
+    (IMDb, Wikipedia, UNESCO). <br> Elles ont été nettoyées et structurées pour ce projet
+    et sont librement téléchargeables.
+  </p>
+
+  <div class="data-buttons">
+    <a href="data/evolution_cinema_africain.csv" download class="data-btn">
+      Évolution du cinéma africain (CSV)
+    </a>
+
+    <a href="data/repartition_pays_cinema_africain.csv" download class="data-btn">
+      Répartition par pays (CSV)
+    </a>
+
+    <a href="data/genres_cinema_africain.csv" download class="data-btn">
+      Genres cinématographiques (CSV)
+    </a>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>Projet réalisé par Mouhamed SOGUE, CN1 — Visualisation de données</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0262c2;
+  color: #222;
+}
+
+/* HEADER */
+.header {
+  background: #fff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  height: 85vh;
+  background-image: url("cinema.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 80px;
+}
+
+.hero-text {
+  max-width: 450px;
+  color: #002a57;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+/* THREE BLOCKS */
+.three-blocks {
+  background: #a4cff4;
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.three-blocks h2 {
+  margin-bottom: 50px;
+}
+
+.blocks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.block {
+  background: #ffffff;
+  padding: 30px;
+  text-align: left;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* WIDE SECTION */
+.wide-section {
+  background: #a4cff4;
+  padding: 80px 60px;
+}
+
+.wide-content {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.wide-image,
+.wide-text {
+  flex: 1;
+}
+
+.download {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #000;
+  text-decoration: none;
+}
+
+/* ACCÈS AUX DONNÉES */
+.access-data {
+  background: #fff;
+  text-align: center;
+}
+
+.data-buttons {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.data-btn {
+  width: 100%;
+  max-width: 500px;
+  padding: 18px 24px;
+  background: #0262c2;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.data-btn:hover {
+  background: #a4cff4;
+  transform: translateY(-3px);
+}
+
+
+/* FOOTER */
+.footer {
+  background: #fff;
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .blocks {
+    grid-template-columns: 1fr;
+  }
+
+  .wide-content {
+    flex-direction: column;
+  }
+
+  .hero {
+    justify-content: center;
+    text-align: center;
+  }
+}
